@@ -1,0 +1,33 @@
+# Smart Route Optimizer - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core Framework
+streamlit>=1.28.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Route Optimization
+ortools>=9.7
+
+# Map Visualization
+folium>=0.14.0
+streamlit-folium>=0.15.0
+
+# Charts and Analytics
+plotly>=5.18.0
+
+# AI/LLM Integration
+litellm>=1.0.0
+
+# Environment Configuration
+python-dotenv>=1.0.0
+
+# Data Generation
+faker>=19.0.0
+
+# Optional: For development
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0
